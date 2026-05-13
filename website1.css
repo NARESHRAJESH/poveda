@@ -1,0 +1,461 @@
+body{
+    margin: 0px;
+}
+
+.main{
+    margin: 0px;
+}
+.sec1{
+   
+    background-image: url(bali1.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 1200px;
+    width: 100%;
+    position: relative;
+}
+
+.nav{   
+    position: absolute;
+    height: 120px;
+    width: 100%;
+    background-color: #485342;
+    text-decoration: none; 
+    position: fixed;
+    z-index: 3;
+}
+
+h4{
+    position: absolute;
+    margin-left:250px;
+    font-size: 35px;
+    margin-bottom: 5px;
+    color: white;
+}
+
+.nav ul li{
+    list-style: none;
+    display: inline-block;
+    padding-right: 120PX;
+}
+
+.nav ul{
+    margin-left: 1000px;
+    padding: 40px 20PX;
+
+}
+
+.nav ul li a:link{
+     color: white;
+    text-decoration: none;
+
+}
+
+a{
+     color: white;
+}
+
+.con1{
+    position: absolute;
+    margin-top: 0%;
+}
+
+    .con1{
+        margin-left: 300px;
+        margin-top: 350px;
+        color:white;
+}
+
+.con1 .one{
+    font-size: 60px;
+    margin:10px;    
+}
+
+.con1 .two{
+    margin-bottom: 0px;
+    font-size: 130px;
+    margin-top: 5px;
+}
+
+.con1 .three{
+    margin: 0px;
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+.but{
+    height: 80px;
+    width: 200px;
+    border-radius: 40px;
+    margin-top: 40px;
+}
+
+.sec2{
+     position: relative;
+    height: 950px;
+    width: 100%;
+    background-color: #C7CeC9;
+     
+} 
+
+ .con2{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+    top: 300px;
+    }
+
+.sec2 .con2 .one{
+    height: 400px;
+    width: 400px;
+    border: 2px solid black;
+    background-image: url(bali2.avif);
+
+}
+.sec2 .con2 .two{
+    height: 400px;
+    width: 400px;
+    border: 2px solid black;
+    background-image: url(bali3.avif);
+}
+.sec2 .con2 .three{
+    height: 400px;
+    width: 400px;
+    border: 2px solid black;
+    background-image: url(bali4.avif);
+}
+
+.sec2 .con1{
+    /* position:relative; */
+    margin: 0%;
+    margin-left: 750px;
+    margin-top: 80px;
+    font-size: 30px;
+    color: #485342;
+}
+
+.sec2 .con3{
+    position: relative;
+}
+
+.sec2 .con3 .one{
+    position: absolute;
+    top: 300px;
+    left: 300px;
+    color: #485342;
+}
+.sec2 .con3 .two{
+    position: absolute;
+    top: 300px;
+    left: 900px;
+      color: #485342;
+}
+.sec2 .con3 .three{
+    position: absolute;
+    top: 300px;
+    left: 1550px;
+      color: #485342;
+}
+
+.sec2 .con4 .one{
+    position: absolute;
+    height: 80px;
+    width: 250px;
+    border: 4px solid #485342;
+    border-radius: 40px;
+    margin-top: 400px;
+    margin-left: 300px;
+    color: #485342;
+    font-size: 20px;
+    background-color: #C7CeC9;
+}
+
+.sec2 .con4 .two{
+    position: absolute;
+    height: 80px;
+    width: 250px;
+    border: 4px solid #485342;
+    border-radius: 40px;
+    margin-top: 400px;
+    margin-left: 900px;
+    color: #485342;
+    font-size: 20px;
+    background-color:#C7CeC9 ;
+}
+
+.sec2 .con4 .three{
+    position: absolute;
+    height: 80px;
+    width: 250px;
+    border: 4px solid #485342;
+    border-radius: 40px;
+    margin-top: 400px;
+    margin-left: 1530px;
+    color: #485342;
+    font-size: 20px;
+    background-color: #C7CeC9;
+}
+
+.sec3{
+    position: relative;
+    left: 0px;
+    height: 770px;
+    background-color: #DBE2DD;
+}
+.sec3 .img1{
+    /* position: relative; */
+    position: absolute;
+    left: 200px;
+}
+
+.sec3 .cont1{
+    position: absolute;
+    left: 1100px;
+    top: 220px;
+    color: #485342;
+}
+
+.sec3 .cont2{
+    position: absolute;
+    left: 1100px;
+    top: 300px;
+    font-size: 20px;
+    color: #485342;
+}
+
+.sec3 .cont3 button{
+    position: absolute;
+    height: 50px;
+    width: 230px;
+    border: 4px solid #485348;
+    left: 1100px;
+    top: 680px;
+    font-size: 15px;
+    color: #485342;
+    background-color:DBE2DD;
+    border-radius: 40px;
+    font-size:15px ;
+}
+
+.sec4{
+    position:relative;
+    height: 850px;
+    background-color: #485342;   
+}
+
+.sec4 .img5{
+    position: absolute;
+    margin-left: 900px;
+}
+
+.sec4 .conten1{
+    position: absolute;
+    margin-top: 240px;
+    left: 200px;
+    font-size: 27px;
+    font-style:Jacques fra ;
+    color: white;   
+}
+
+.sec4 .conten2{
+    position: absolute;
+    margin-top: 420px;
+    margin-left: 200px;
+    font-size: 18px;
+    color: white;
+    line-height: 25px;
+}
+
+.sec4 .conten3 button{
+    position: absolute;
+    height: 60px;
+    width: 250px;
+    border: 4px solid white;
+    margin-top: 610px;
+    left: 200px;
+    font-size: 20px;
+    border-radius: 40px;
+    font-size: 15px;
+    background-color:#485342 ;
+    color: white;
+}
+
+.sec5{
+    height: 450px;
+    position: relative;
+    background-color: #2F3A29;
+}
+
+.sec5 h1{
+    position: absolute;
+    top: 30px;
+    margin-left: 670px;
+    font-size: 48px;
+    color: white;
+}
+
+.sec5 p{
+    position: absolute;
+    top: 150px;
+    left: 675px;
+    color: white;
+    text-align: center;
+    font-size: 20px;
+}
+
+.sec5 h4{
+    position:absolute;
+     top: 280px;
+    left: 625px;
+    color: white;
+    font-size: 20px;
+}
+
+.sec6{
+    position: relative;
+    height: 800px;
+    background-color:#DBE2DD;
+}
+
+.sec6 .content1{
+    position: absolute;
+    left: 400px;
+    top: 200px;
+}
+
+.sec6 .content2{
+    position: absolute;
+    left: 800px;
+    top: 200px;
+}
+
+.sec6 .content3{
+    position: absolute;
+    left: 1200px;
+        top: 200px;
+
+}
+
+.sec6 h1{
+    position: absolute;
+    left:650px;
+    top: 50px;
+    font-size: 50px;
+    color: #485342;
+}
+
+.sec6 .content4 button{
+    position: absolute;
+    height: 50px;
+    width: 250px;
+    top: 650px;
+    left: 850px;
+    border: 4px solid #2F3A29;
+    border-radius: 40px;
+    background: none;
+}
+
+.sec7{
+    position: relative;
+    height: 500px;
+    background-color: #485342;
+}
+
+.sec7 .co1{
+position: absolute;
+left: 300px;
+top: 180px;
+color: white;
+}
+
+.sec7 .co1 p{
+    font-size: 15px;
+}
+
+.sec7 .co2{
+    position: absolute;
+    left: 800px;
+    top: 180px;
+    color: white;
+}
+
+.sec7 .co2 input{
+    height: 50px;
+    width: 500px;
+    background-color:#C7CeC9;
+    text-align:50px right;
+    font-size: 18PX;
+}
+
+.sec7 .co2 button{
+    position: absolute;
+    height: 40px;
+    width: 200px;
+    border: 4px solid white;
+    color: white;
+    border-radius: 40px;
+    background: none;
+    font-size: 15px;    
+}
+
+.sec7 .co2 button:hover{
+    background-color:white;
+    color: black;
+}
+
+.sec7 .co2 input:hover{
+    background-color: white;
+}
+
+.sec8{
+    position: relative;
+    height: 400px;
+    background-color:#C7CeC9; 
+}
+
+.sec8 .content1{
+    position: absolute;
+    top: 100px;
+    left: 550px;
+    font-size: 20px;
+}
+
+.sec8 .content1 ul li a{
+    color: #2F3A29;
+}
+
+.sec8 .content1 ul li {
+   list-style: none;
+}
+
+.sec8 .content2{
+    position: absolute;
+    top: 100px;
+    left: 800px;
+    font-size: 20px;
+}
+
+.sec8 .content2 ul li a{
+    color: #2F3A29;
+}
+
+.sec8 .content2 ul li {
+   list-style: none;
+}
+
+.sec8 .content3 {
+    position: absolute;
+    font-size: 20px;
+    margin-left: 850px;
+    margin-top: 180px;
+}
+
+.sec8 h1{
+    position: absolute;
+    margin-top: 150px;
+    left: 220px;
+    font-size: 40px;
+    color: #2F3A29;
+}
